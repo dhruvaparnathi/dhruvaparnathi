@@ -17,7 +17,7 @@
     <a href="https://macbook-os.netlify.app/" target="_blank">
       <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-MacBook_OS-00F5D4?style=for-the-badge&logo=apple&logoColor=090d16" alt="Portfolio" />
     </a>
-    <a href="[https://drive.google.com/file/d/1fm7t0e37LetM8frBaZppfO3IEeC8pZg6/view](https://drive.google.com/file/d/1DV6tZv9VaoZ9A_V7MLBvBWU9OT96j_mN/view?usp=sharing)" target="_blank">
+    <a href="https://drive.google.com/file/d/1fm7t0e37LetM8frBaZppfO3IEeC8pZg6/view" target="_blank">
       <img src="https://img.shields.io/badge/CURRICULUM_VITAE-View_Resume-FF007F?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
     </a>
     <a href="https://linkedin.com/in/dhruv-aparnathi" target="_blank">
